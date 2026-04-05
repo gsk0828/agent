@@ -1,0 +1,66 @@
+2026-04-05 13:29:03,766 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-05 13:29:03,766 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 在我的城市当前天气下，应该怎么保养扫地机器人
+2026-04-05 13:29:07,616 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-04-05 13:29:07,617 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-05 13:29:07,958 - agent - WARNING - agent_tools.py:151 - [get_user_location]空城市信息 info=OK infocode=10000 ip=111.249.70.227 raw={'status': '1', 'info': 'OK', 'infocode': '10000', 'province': [], 'city': [], 'adcode': [], 'rectangle': []}
+2026-04-05 13:29:07,958 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-04-05 13:29:08,033 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-05 13:29:08,033 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 未知城市
+2026-04-05 13:29:22,888 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-05 13:29:22,889 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 南京市
+2026-04-05 13:37:42,866 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-05 13:37:42,866 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 告诉我在我当前的城市，怎么保养扫地机器人
+2026-04-05 13:37:48,054 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-04-05 13:37:48,054 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-05 13:37:48,780 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-04-05 13:37:48,844 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-05 13:37:48,844 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 南京市
+2026-04-05 13:37:53,470 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-05 13:37:53,470 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人保养维护指南'}
+2026-04-05 13:38:00,123 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-05 13:38:01,468 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-05 13:38:01,468 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 定期清理滚刷和边刷上的缠绕物，清空尘盒并清洗滤网（若为可水洗类型），检查并清理传感器和充电触点，避免在潮湿或有大量液体的地面使用，长时间不使用时应关闭电源并存放于干燥处。
+2026-04-05 14:10:15,780 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-05 14:10:15,781 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 根据我的城市，为我生成保养报告
+2026-04-05 14:10:19,681 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-04-05 14:10:19,681 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-05 14:10:20,178 - agent - WARNING - agent_tools.py:151 - [get_user_location]空城市信息 info=OK infocode=10000 ip=111.250.111.90 raw={'status': '1', 'info': 'OK', 'infocode': '10000', 'province': [], 'city': [], 'adcode': [], 'rectangle': []}
+2026-04-05 14:10:20,178 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-04-05 14:10:20,253 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-05 14:10:20,253 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 未知城市
+2026-04-05 14:10:40,065 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-05 14:10:40,065 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 根据我的城市，为我生成保养报告
+2026-04-05 14:11:27,627 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-05 14:11:27,628 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 根据我的城市，为我生成保养报告
+2026-04-05 14:11:31,639 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-04-05 14:11:31,639 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-05 14:11:32,370 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-04-05 14:11:32,442 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-05 14:11:32,442 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 南京市
+2026-04-05 14:11:37,224 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-05 14:11:37,224 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '南京市'}
+2026-04-05 14:11:37,449 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-05 14:11:38,373 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-05 14:11:38,374 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 城市南京市天气为晴，气温28摄氏度，空气湿度25%，南风≤3级，数据发布时间2026-04-05 14:04:41。
+2026-04-05 14:11:44,223 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-05 14:11:44,223 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '低湿度环境下扫地机器人保养指南 干燥天气维护'}
+2026-04-05 14:11:47,503 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-05 14:11:48,053 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-05 14:11:48,053 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 参考资料中未提及低湿度环境或干燥天气下扫地机器人的保养与维护相关内容。
+2026-04-05 14:11:52,130 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-05 14:11:52,130 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人日常保养维护指南'}
+2026-04-05 14:11:57,780 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-05 14:11:59,120 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-05 14:11:59,120 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 定期清理滚刷和边刷上的缠绕物，清空尘盒并擦拭滤网，检查传感器是否被灰尘覆盖，保持充电触点清洁，避免在潮湿或有大量液体的地面使用，并按照说明书建议周期更换滤网、滚刷等耗材。
+2026-04-05 16:52:43,093 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-05 16:52:43,093 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 你是谁
+2026-04-05 16:52:54,969 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-05 16:52:54,969 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我来自南京
+2026-04-05 16:53:06,541 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-05 16:53:06,542 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我来自哪
+2026-04-05 16:53:08,507 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-04-05 16:53:08,507 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-05 16:53:08,871 - agent - WARNING - agent_tools.py:151 - [get_user_location]空城市信息 info=OK infocode=10000 ip=111.249.70.227 raw={'status': '1', 'info': 'OK', 'infocode': '10000', 'province': [], 'city': [], 'adcode': [], 'rectangle': []}
+2026-04-05 16:53:08,871 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-04-05 16:53:08,954 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-05 16:53:08,955 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 未知城市

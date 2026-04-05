@@ -1,0 +1,33 @@
+2026-04-04 15:40:26,769 - agent - INFO - vector_store.py:74 - [加载知识库]D:\pythonProject\codes\zhisaotong-Agent-master\data\扫地机器人100问.pdf内容已经存在知识库内，跳过
+2026-04-04 15:40:26,770 - agent - INFO - vector_store.py:74 - [加载知识库]D:\pythonProject\codes\zhisaotong-Agent-master\data\扫地机器人100问2.txt内容已经存在知识库内，跳过
+2026-04-04 15:40:26,770 - agent - INFO - vector_store.py:74 - [加载知识库]D:\pythonProject\codes\zhisaotong-Agent-master\data\扫拖一体机器人100问.txt内容已经存在知识库内，跳过
+2026-04-04 15:40:26,771 - agent - INFO - vector_store.py:74 - [加载知识库]D:\pythonProject\codes\zhisaotong-Agent-master\data\故障排除.txt内容已经存在知识库内，跳过
+2026-04-04 15:40:26,772 - agent - INFO - vector_store.py:74 - [加载知识库]D:\pythonProject\codes\zhisaotong-Agent-master\data\维护保养.txt内容已经存在知识库内，跳过
+2026-04-04 15:40:26,772 - agent - INFO - vector_store.py:74 - [加载知识库]D:\pythonProject\codes\zhisaotong-Agent-master\data\选购指南.txt内容已经存在知识库内，跳过
+2026-04-04 22:53:16,632 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-04 22:53:16,632 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 给我生成我的使用报告
+2026-04-04 22:53:19,468 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fill_context_for_report
+2026-04-04 22:53:19,468 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-04 22:53:19,469 - agent - INFO - middleware.py:24 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-04 22:53:19,469 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-04 22:53:19,469 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-04 22:53:22,004 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_id
+2026-04-04 22:53:22,004 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-04 22:53:22,005 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_id调用成功
+2026-04-04 22:53:22,005 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-04 22:53:22,005 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 1001
+2026-04-04 22:53:23,831 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-04 22:53:23,831 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-04 22:53:23,831 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-04 22:53:23,832 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-04 22:53:23,832 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 2025-10
+2026-04-04 22:53:26,912 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fetch_external_data
+2026-04-04 22:53:26,912 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'user_id': '1001', 'month': '2025-10'}
+2026-04-04 22:53:26,913 - agent - INFO - middleware.py:24 - [tool monitor]工具fetch_external_data调用成功
+2026-04-04 22:53:26,914 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-04 22:53:26,914 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | {"特征": "65㎡公寓 | 单身 | 木地板", "效率": "覆盖率:86%\\n日均清扫:46㎡\\n漏扫区域:沙发底部（高度不足）", "耗材": "主刷寿命:剩余40天\\nHEPA滤网:剩余20%", "对比": "优于68%同面积用户（清洁频率持续回升）"}
+2026-04-04 22:53:29,486 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-04 22:53:29,486 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人主刷和HEPA滤网更换周期及保养建议'}
+2026-04-04 22:53:35,556 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-04 22:53:35,557 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-04 22:53:35,557 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 主刷建议每6-12个月更换一次，若出现明显磨损或清洁效果下降可提前更换；HEPA滤网建议每3-6个月更换一次，具体周期视使用频率和环境灰尘量而定。保养方面，应定期清理主刷缠绕的毛发和杂物，保持HEPA滤网干燥清洁，避免水洗（除非标明可水洗），并按照说明书指引进行维护。
